@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- The AI guidelines say where to read their `laravel-scripts` version and branch, and the newer copy of a shared rule wins wherever it is placed, while project-specific rules still win over shared ones.
+- The README shows how to link a parent directory to a `laravel-scripts` checkout to use the current rules in every project.
+
 ## [1.13.0] - 2026-11-26
 
 _Stable release based on [1.13.0-rc.1]._
@@ -381,6 +388,7 @@ _Stable release based on [0.1.0-rc.1]._
 
 - New changelog file.
 
+[Unreleased]: https://github.com/internetguru/laravel-scripts/compare/staging...dev
 [1.13.0]: https://github.com/internetguru/laravel-scripts/compare/v1.12.0...v1.13.0
 [1.13.0-rc.1]: https://github.com/internetguru/laravel-scripts/releases/tag/v1.12.0
 [1.12.0]: https://github.com/internetguru/laravel-scripts/compare/v1.11.0...v1.12.0

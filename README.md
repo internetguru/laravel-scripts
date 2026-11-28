@@ -70,6 +70,16 @@ The package ships [Laravel Boost](https://github.com/laravel/boost) guidelines (
 
 Put project-specific rules in the application's `.ai/rules`, not here.
 
+To use the current rules in every project, link a shared parent directory to a `laravel-scripts` checkout and run Claude Code from there. For example, with packages in `~/Work/internetguru`:
+
+```sh
+cd ~/Work
+ln -s internetguru/laravel-scripts/resources/boost/guidelines/core.md CLAUDE.md
+mkdir -p .claude && ln -s ../internetguru/laravel-scripts/resources/boost/skills .claude/skills
+```
+
+Claude Code started in `~/Work` or any directory below it then loads the rules and skills from the checkout's current branch. Where a project's generated copy is older, the newer version wins (see the guidelines).
+
 ## License & Commercial Terms
 
 ### License
