@@ -1,6 +1,10 @@
 # Internet Guru
 
+Rules from `internetguru/laravel-scripts`. Its version is in the package's `VERSION` file: `vendor/internetguru/laravel-scripts/VERSION` in a project, or `../../../VERSION` from this file in a `laravel-scripts` checkout (follow the symlink first). In a checkout, also read the branch from git.
+
 This application is built by Internet Guru on top of its own `internetguru/*` packages. These rules apply on top of the Laravel Boost guidelines and win where the two differ.
+
+The same Internet Guru rules can reach you more than once. A project's `CLAUDE.md`, `AGENTS.md` and skills are generated from the `laravel-scripts` version in its `composer.lock`. A broader file, such as a root `CLAUDE.md`, may link to a `laravel-scripts` checkout directly. When two copies of a `laravel-scripts` rule differ, follow the one with the newer version, wherever it is placed. At the same version, `dev` is newer than `staging`, and `staging` is newer than `main`. This only decides between versions of the shared rules. A rule the project added itself, in `.ai/rules` or anywhere else outside `laravel-scripts`, is more specific and still wins over a shared rule.
 
 ## Boundaries
 
