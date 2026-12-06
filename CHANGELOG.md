@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- The AI guidelines ask to settle the order of multi-step work before the first step, and again when the plan changes: each step after what it needs, each change by one route, and what is hard to undo or reaches others last.
+
 ## [1.14.0] - 2026-11-28
 
 _Stable release based on [1.14.0-rc.1]._
