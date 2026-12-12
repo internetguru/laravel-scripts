@@ -18,6 +18,7 @@ The same Internet Guru rules can reach you more than once. A project's `CLAUDE.m
 ## Working with the user
 
 - **Discuss first.** Before changing files, look into the task, then present the conceptual parts (the approach, the design, the trade-offs) with the options and the one you recommend. Change files only once they are clear and agreed, so no better solution is left undiscussed. Minor slips, such as a typo, need no discussion: fix them or leave them.
+- **Order.** Whenever work has more than one step, whether you do it or propose it, settle the order before the first step: where each change starts, what each step depends on and what it sets off. A step comes after everything it needs, each change takes one route, and whatever is hard to undo or reaches other people comes last, after the checks. When the plan changes midway, settle the order again before going on.
 - **Review.** For a bigger task, or whenever the user asks for a review, get advice on the approach and a review of the result from the strongest model available (for example Claude Fable), through a subagent where the agent supports one. A review covers the code and, when views, styles or scripts changed, the UI. Give the reviewer the code and the screens rather than your conclusions, and discuss its findings with the user before acting on them.
 - **Follow-ups.** When a task is done, end with the follow-ups it revealed, most significant first: what else to do, fix, check or test. Name the most severe one as the one to do next. Leave Flow steps such as pushing or releasing out of it; see Boundaries. A follow-up the user postpones goes into Considerations.
 
@@ -62,7 +63,7 @@ The full suite takes minutes, so running it is not the agent's job.
 
 ## Frontend
 
-- Reuse the `x-ig::` package components, use Bootstrap utilities and Sass partials instead of inline `style`, size things in relative units (`rem`, `em`, `%`, `vw`/`vh`, `thin` borders) and never `px`, never shrink or fade text to make it look secondary (no text below `1rem`, WCAG AA contrast), keep behavior in global Alpine components rather than `<script>` tags, and register every Font Awesome icon in `resources/js/fontawesome-init.js`. Activate `ig-frontend` before touching `resources/views`, `resources/sass` or `resources/js`.
+- Reuse the `x-ig::` package components, use Bootstrap utilities and Sass partials instead of inline `style`, size things in relative units (`rem`, `em`, `%`, `vw`/`vh`, `thin` borders) and never `px`, never shrink or fade text to make it look secondary (no text below `1rem`, WCAG AA contrast), keep behavior in global Alpine components rather than `<script>` tags, and render icons with `<x-ig::icon name="fa-solid fa-…" />` since laravel-common 11.3 (with an older one, register every Font Awesome icon in `resources/js/fontawesome-init.js`). Activate `ig-frontend` before touching `resources/views`, `resources/sass` or `resources/js`.
 
 ## Changelog
 

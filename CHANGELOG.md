@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- The AI guidelines ask to settle the order of multi-step work before the first step, and again when the plan changes: each step after what it needs, each change by one route, and what is hard to undo or reaches others last.
+
+### Changed
+
+- With laravel-common 11.3 or later, the AI guidelines render icons with `x-ig::icon` instead of registering them in `fontawesome-init.js`, and treat `<i>` icons as deprecated.
+
 ## [1.14.0] - 2026-11-28
 
 _Stable release based on [1.14.0-rc.1]._
@@ -392,6 +402,7 @@ _Stable release based on [0.1.0-rc.1]._
 
 - New changelog file.
 
+[Unreleased]: https://github.com/internetguru/laravel-scripts/compare/staging...dev
 [1.14.0]: https://github.com/internetguru/laravel-scripts/compare/v1.13.0...v1.14.0
 [1.14.0-rc.1]: https://github.com/internetguru/laravel-scripts/releases/tag/v1.13.0
 [1.13.0]: https://github.com/internetguru/laravel-scripts/compare/v1.12.0...v1.13.0
