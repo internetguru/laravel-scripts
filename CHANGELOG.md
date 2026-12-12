@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- The frontend skill notes that laravel-common 12 drops the helpers for `<i>` icons.
+
 ## [1.15.0] - 2026-12-12
 
 _Stable release based on [1.15.0-rc.1]._
