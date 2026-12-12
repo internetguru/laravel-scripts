@@ -63,7 +63,7 @@ The full suite takes minutes, so running it is not the agent's job.
 
 ## Frontend
 
-- Reuse the `x-ig::` package components, use Bootstrap utilities and Sass partials instead of inline `style`, size things in relative units (`rem`, `em`, `%`, `vw`/`vh`, `thin` borders) and never `px`, never shrink or fade text to make it look secondary (no text below `1rem`, WCAG AA contrast), keep behavior in global Alpine components rather than `<script>` tags, and register every Font Awesome icon in `resources/js/fontawesome-init.js`. Activate `ig-frontend` before touching `resources/views`, `resources/sass` or `resources/js`.
+- Reuse the `x-ig::` package components, use Bootstrap utilities and Sass partials instead of inline `style`, size things in relative units (`rem`, `em`, `%`, `vw`/`vh`, `thin` borders) and never `px`, never shrink or fade text to make it look secondary (no text below `1rem`, WCAG AA contrast), keep behavior in global Alpine components rather than `<script>` tags, and render icons with `<x-ig::icon name="fa-solid fa-…" />` since laravel-common 11.3 (with an older one, register every Font Awesome icon in `resources/js/fontawesome-init.js`). Activate `ig-frontend` before touching `resources/views`, `resources/sass` or `resources/js`.
 
 ## Changelog
 
