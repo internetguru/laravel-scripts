@@ -78,7 +78,7 @@ Never make text harder to read to make it look less important. Show that somethi
 - **Icons since laravel-common 11.3** (check with `composer show internetguru/laravel-common`):
   - Render each icon on the server with `<x-ig::icon name="fa-solid fa-fw fa-phone" class="me-1" />`. `name` takes the classes an `<i>` tag would have, other attributes go on the `<svg>`, and PHP calls `Icon::html()`. `app.scss` imports `ig::common/icon`.
   - It needs no registration. An unknown icon fails the render outside production, so tests catch it.
-  - `<i class="fa-…">` tags and `resources/js/fontawesome-init.js` are deprecated. Move an icon you touch to `x-ig::icon`. Once no `<i>` icon is left, including in the package components the application renders, remove the script, its import and the `@fortawesome` packages.
+  - `<i class="fa-…">` tags and `resources/js/fontawesome-init.js` are deprecated, and laravel-common 12 drops their helpers. Move an icon you touch to `x-ig::icon`. Once no `<i>` icon is left, including in the package components the application renders, remove the script, its import and the `@fortawesome` packages.
 - **Icons before laravel-common 11.3:** Font Awesome uses the SVG core with an explicit library. Every icon must be imported and added to `library.add(…)` in `resources/js/fontawesome-init.js`. Otherwise the `<i class="fa-solid fa-…">` tag silently renders nothing, even when the class name is right.
 - **Images:**
   - Photos and other raster images (`jpg`, `png`, `webp`, `gif`, `avif`) in an `<img>` live on the laravel-images source disk and render with `<x-ig-images::img>`, which resizes, converts and sizes them. laravel-common's image check logs any other local raster `<img>` as critical.
