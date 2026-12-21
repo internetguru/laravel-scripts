@@ -20,14 +20,14 @@ The same Internet Guru rules can reach you more than once. A project's `CLAUDE.m
 - **Discuss first.** Before changing files, look into the task, then present the conceptual parts (the approach, the design, the trade-offs) with the options and the one you recommend. Change files only once they are clear and agreed, so no better solution is left undiscussed. Minor slips, such as a typo, need no discussion: fix them or leave them.
 - **Order.** Whenever work has more than one step, whether you do it or propose it, settle the order before the first step: where each change starts, what each step depends on and what it sets off. A step comes after everything it needs, each change takes one route, and whatever is hard to undo or reaches other people comes last, after the checks. When the plan changes midway, settle the order again before going on.
 - **Review.** For a bigger task, or whenever the user asks for a review, get advice on the approach and a review of the result from the strongest model available (for example Claude Fable), through a subagent where the agent supports one. A review covers the code and, when views, styles or scripts changed, the UI. Give the reviewer the code and the screens rather than your conclusions, and discuss its findings with the user before acting on them.
-- **Follow-ups.** When a task is done, end with the follow-ups it revealed, most significant first: what else to do, fix, check or test. Name the most severe one as the one to do next. Leave Flow steps such as pushing or releasing out of it; see Boundaries. A follow-up the user postpones goes into Considerations.
+- **Follow-ups.** When a task is done, end with the follow-ups it revealed, most significant first: what else to do, fix, check or test. Name the most severe one as the one to do next. Leave Flow steps such as pushing or releasing out of it; see Boundaries. A follow-up not carried out in the task goes into Considerations right away, without waiting for the user to postpone it.
 
 ## Considerations
 
 - A change worth considering that is not carried out now goes into the `## Considerations` section of the application's `README.md`, so it is not lost. Examples: a change for an `internetguru/*` package, a docker-ansible or server change, a check with a third party, a follow-up refactoring.
 - Write one bullet per item: where the change belongs, what to do, why, and what in the application to update or remove once it is done.
 - When the section grows past about five items, move it to `CONSIDERATIONS.md` in the application root and link that file from the README.
-- Remove an item once it is done or dropped.
+- **Review at the end of every task.** Before the final report, review the Considerations of every repository the task touched and make sure they are all up to date: add what the task left for later, rewrite an item whose state changed, also by work in another repository or outside the code (a release, a server or a third party), and remove one that is done or dropped.
 
 ## Data
 

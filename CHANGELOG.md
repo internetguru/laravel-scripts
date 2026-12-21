@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- At the end of every task, agents review the Considerations of each repository the task touched and bring them up to date, and record a follow-up that is not carried out right away instead of waiting until the user postpones it.
+
 ## [1.16.0] - 2026-12-12
 
 _Stable release based on [1.16.0-rc.1]._
