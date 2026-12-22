@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Agents get a review for a diff over about 150 lines, for authorization, payments or migrations, for a new or redesigned screen, or when the user asks, and no longer for smaller changes.
 - At the end of a task, agents update only the Considerations the task affected, in the repositories it changed, and name the items they added.
 - After a package update, agents run the affected test files and leave the full suite to the developer.
+- Agents discuss the approach first only for new features, real design choices, changes to a public API or stored data, and steps that are hard to undo; a clear, small task they do right away and report.
 
 ## [1.17.0] - 2026-12-21
 
