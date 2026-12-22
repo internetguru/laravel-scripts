@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Agents run `flow --pull` before a task without asking; every other Flow command and `git push` still need the user's approval.
+
 ## [1.17.0] - 2026-12-21
 
 _Stable release based on [1.17.0-rc.1]._
