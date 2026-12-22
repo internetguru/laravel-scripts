@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Agents run `flow --pull` before a task without asking; every other Flow command and `git push` still need the user's approval.
 - Agents get a review for a diff over about 150 lines, for authorization, payments or migrations, for a new or redesigned screen, or when the user asks, and no longer for smaller changes.
 - At the end of a task, agents update only the Considerations the task affected, in the repositories it changed, and name the items they added.
+- After a package update, agents run the affected test files and leave the full suite to the developer.
 
 ## [1.17.0] - 2026-12-21
 
