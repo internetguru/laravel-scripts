@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - After a package update, agents run the affected test files and leave the full suite to the developer.
 - Agents discuss the approach first only for new features, real design choices, changes to a public API or stored data, and steps that are hard to undo; a clear, small task they do right away and report.
 - The frontend skill lists every `x-ig::` component of laravel-common, grouped by use.
+- Agents start the Vite dev server themselves when a task needs it and it is not running, and stop only a server they started.
+- Agents open and link local pages under both the network IP and `localhost`, with the port, so the pages also work on external devices.
 
 ## [1.17.0] - 2026-12-21
 

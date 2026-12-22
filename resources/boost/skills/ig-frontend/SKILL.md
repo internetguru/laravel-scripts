@@ -92,4 +92,4 @@ Never make text harder to read to make it look less important. Show that somethi
 
 ## Building
 
-If a change does not appear in the browser, tell the user it needs a Vite rebuild (`composer run dev`).
+If a change does not appear in the browser, check that the Vite dev server is running, and start it if it is not (see `ig-local-environment`). Never run `npm run build`.

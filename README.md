@@ -80,6 +80,10 @@ mkdir -p .claude && ln -s ../internetguru/laravel-scripts/resources/boost/skills
 
 Claude Code started in `~/Work` or any directory below it then loads the rules and skills from the checkout's current branch. Where a project's generated copy is older, the newer version wins (see the guidelines).
 
+## Considerations
+
+- **laravel-common:** let the shared Vite plugin (`resources/js/vite-dev-watch.js`) set `server.hmr.host` from `APP_WWW`, so every application's styles and scripts load on external devices without its own setting; martapavelka, giftcarder_www and internetguru-laravel lack it now. Then shorten "External devices" in the `ig-local-environment` skill and drop the setting from the applications' `vite.config.js`.
+
 ## License & Commercial Terms
 
 ### License
