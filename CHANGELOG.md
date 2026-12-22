@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Changed
 
 - Agents run `flow --pull` before a task without asking; every other Flow command and `git push` still need the user's approval.
+- Agents get a review for a diff over about 150 lines, for authorization, payments or migrations, for a new or redesigned screen, or when the user asks, and no longer for smaller changes.
 
 ## [1.17.0] - 2026-12-21
 
