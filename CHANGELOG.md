@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.17.0] - 2026-12-21
+
+_Stable release based on [1.17.0-rc.1]._
+
+## [1.17.0-rc.1] - 2026-12-21
+
+### Changed
+
+- At the end of every task, agents review the Considerations of each repository the task touched and bring them up to date, and record a follow-up that is not carried out right away instead of waiting until the user postpones it.
+
 ## [1.16.0] - 2026-12-12
 
 _Stable release based on [1.16.0-rc.1]._
@@ -416,6 +426,8 @@ _Stable release based on [0.1.0-rc.1]._
 
 - New changelog file.
 
+[1.17.0]: https://github.com/internetguru/laravel-scripts/compare/v1.16.0...v1.17.0
+[1.17.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.16.0...staging
 [1.16.0]: https://github.com/internetguru/laravel-scripts/compare/v1.15.0...v1.16.0
 [1.16.0-rc.1]: https://github.com/internetguru/laravel-scripts/releases/tag/v1.15.0
 [1.15.0]: https://github.com/internetguru/laravel-scripts/compare/v1.14.0...v1.15.0
