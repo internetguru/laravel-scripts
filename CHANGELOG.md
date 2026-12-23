@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.18.0] - 2026-12-22
+
+_Stable release based on [1.18.0-rc.1]._
+
 ## [1.18.0-rc.1] - 2026-12-22
 
 ### Changed
@@ -439,6 +443,7 @@ _Stable release based on [0.1.0-rc.1]._
 
 - New changelog file.
 
+[1.18.0]: https://github.com/internetguru/laravel-scripts/compare/v1.17.0...v1.18.0
 [1.18.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.17.0...staging
 [1.17.0]: https://github.com/internetguru/laravel-scripts/compare/v1.16.0...v1.17.0
 [1.17.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.16.0...staging
