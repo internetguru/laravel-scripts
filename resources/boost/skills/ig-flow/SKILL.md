@@ -25,7 +25,7 @@ A change moves feature → `dev` → `staging` → production; a hotfix goes str
 - Flow owns `VERSION`, the version headings and compare links in `CHANGELOG.md`, the tags, and every merge between the branches above. Never do these by hand, and never write or amend Flow's commits (`Update changelog…`, `Update control files`).
 - The one exception is a major bump, when a breaking change requires it and the user decides to: a plain `VERSION` edit on `dev`, committed alone, e.g. `Start version 4.0.0`.
 - Commit finished changes yourself, on the current branch. After committing, offer to push or release and say exactly what each runs.
-- Run a Flow command only after the user agrees to that specific step; approving one step does not approve the next. Pass `--yes`, since there is no terminal for Flow's prompts.
+- `flow --pull` on its own needs no approval. Run any other Flow command only after the user agrees to that specific step; approving one step does not approve the next. Pass `--yes`, since there is no terminal for Flow's prompts.
 - A non-zero exit stops the sequence: report it. Never retry with `--force`, and use `--conform` only on `staging`, unless the user asks.
 - Changelog entries go under `[Unreleased]` on `dev`, feature and hotfix branches, and under the current release candidate heading on `staging` (see `ig-changelog`).
 

@@ -4,6 +4,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.18.0] - 2026-12-22
+
+_Stable release based on [1.18.0-rc.1]._
+
+## [1.18.0-rc.1] - 2026-12-22
+
+### Changed
+
+- Agents run `flow --pull` before a task without asking; every other Flow command and `git push` still need the user's approval.
+- Agents get a review for a diff over about 150 lines, for authorization, payments or migrations, for a new or redesigned screen, or when the user asks, and no longer for smaller changes.
+- At the end of a task, agents update only the Considerations the task affected, in the repositories it changed, and name the items they added.
+- After a package update, agents run the affected test files and leave the full suite to the developer.
+- Agents discuss the approach first only for new features, real design choices, changes to a public API or stored data, and steps that are hard to undo; a clear, small task they do right away and report.
+- The frontend skill lists every `x-ig::` component of laravel-common, grouped by use.
+- Agents start the Vite dev server themselves when a task needs it and it is not running, and stop only a server they started.
+- Agents open and link local pages under both the network IP and `localhost`, with the port, so the pages also work on external devices.
+
 ## [1.17.0] - 2026-12-21
 
 _Stable release based on [1.17.0-rc.1]._
@@ -426,6 +443,8 @@ _Stable release based on [0.1.0-rc.1]._
 
 - New changelog file.
 
+[1.18.0]: https://github.com/internetguru/laravel-scripts/compare/v1.17.0...v1.18.0
+[1.18.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.17.0...staging
 [1.17.0]: https://github.com/internetguru/laravel-scripts/compare/v1.16.0...v1.17.0
 [1.17.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.16.0...staging
 [1.16.0]: https://github.com/internetguru/laravel-scripts/compare/v1.15.0...v1.16.0

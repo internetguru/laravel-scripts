@@ -11,7 +11,12 @@ The stack is Blade and Livewire 4 on Bootstrap 5, compiled by Vite, with Alpine.
 ## Blade
 
 - **Reuse package components before writing markup:**
-  - `x-ig::` (laravel-common): `input`, `form`, `submit`, `card`, `card-row`, `modal`, `label`, `message`, `breadcrumb`, `print-button`, `editable`, `copy-url`, `share-page`, `association-history`, `footer`
+  - `x-ig::` (laravel-common); an older version may lack some, so check `vendor/internetguru/laravel-common/src/View/Components`:
+    - forms: `form`, `input`, `submit`
+    - layout: `page-heading`, `breadcrumb`, `card`, `card-row`, `modal`, `footer`, `footer-copy`, `lang-switch`, `app-icons`
+    - content: `icon`, `label`, `phone`, `message`, `tag-cloud`, `editable`, `association-history`
+    - actions: `print-button`, `copy-url`, `share-page`, `share-button`, `share-item`, `share-order`, `native-share`, `email-feedback`
+    - page state: `watch`, `page-watch`, `demo-info`, `read-only-mode-info`, `component-signatures`
   - `x-ig-user::` (laravel-user) and `x-model-browser::` (laravel-model-browser)
   - Read a component's class in the package (`src/View/Components`) for its attributes before using it.
 - **Write forms with `x-ig::form`, `x-ig::input` and `x-ig::submit`,** not raw `<form>`, `<input>` and `<button>` elements. They handle labels, validation errors, old input and translations.
@@ -87,4 +92,4 @@ Never make text harder to read to make it look less important. Show that somethi
 
 ## Building
 
-If a change does not appear in the browser, tell the user it needs a Vite rebuild (`composer run dev`).
+If a change does not appear in the browser, check that the Vite dev server is running, and start it if it is not (see `ig-local-environment`). Never run `npm run build`.
