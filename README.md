@@ -82,7 +82,7 @@ Claude Code started in `~/Work` or any directory below it then loads the rules a
 
 ## Considerations
 
-- **laravel-common:** let the shared Vite plugin (`resources/js/vite-dev-watch.js`) set `server.hmr.host` from `APP_WWW`, so every application's styles and scripts load on external devices without its own setting; martapavelka, giftcarder_www and internetguru-laravel lack it now. Then shorten "External devices" in the `ig-local-environment` skill and drop the setting from the applications' `vite.config.js`.
+- **laravel-common:** its shared Vite plugin takes the address of the assets from `APP_WWW` since the release after 14.5, so they load on external devices. Once an application has that release, drop `server.host` and `server.hmr` from its `vite.config.js` (giftcarder, steakgrill). martapavelka, giftcarder_www and internetguru-laravel use an older major version and get it with their upgrade, or need the setting until then. When all have it, shorten "External devices" in the `ig-local-environment` skill.
 
 ## License & Commercial Terms
 
