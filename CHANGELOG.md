@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Agents open and link local pages only under the network IP with the port, no longer under `localhost` as well, so every link also works on external devices.
+
 ## [1.18.0] - 2026-12-22
 
 _Stable release based on [1.18.0-rc.1]._

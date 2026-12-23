@@ -80,4 +80,4 @@ The full suite takes minutes, so running it is not the agent's job.
 ## Local environment
 
 - The application runs in Docker (service `laravel`, code mounted at `/app`), deployed locally by docker-ansible. `internetguru/laravel-scripts` adds composer scripts that run inside it: `composer run artisan <command>`, `composer run test:php`, `composer run test:browser`, `composer run test:all`, `composer run bash`, `composer run migrate:fresh`. Activate `ig-local-environment` when tests or Artisan fail to run.
-- Whenever you open a page of the application or give the user a link to it, use both addresses, `http://<ip>:<port>` and `http://localhost:<port>`, with the computer's current network IP and the application's `WWW_PORT`, so the page also opens on a phone or another external device. `ig-local-environment` says how to find them.
+- Whenever you open a page of the application or give the user a link to it, use `http://<ip>:<port>`, never `localhost`, with the computer's current network IP and the application's `WWW_PORT`, so the page also opens on a phone or another external device. `ig-local-environment` says how to find them.
