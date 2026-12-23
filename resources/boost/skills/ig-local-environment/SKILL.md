@@ -33,10 +33,7 @@ The application runs in Docker. docker-ansible deploys it locally to the `<group
 
 ## Opening the application
 
-Open and report every page under both addresses, with the port even when it is 80:
-
-- `http://<ip>:<port>` works on this computer and on external devices in the same network, such as a phone.
-- `http://localhost:<port>` works on this computer only, whatever network it is on.
+Open and report every page as `http://<ip>:<port>`, with the port even when it is 80. It works on this computer and on external devices in the same network, such as a phone. Do not use `http://localhost:<port>`, which works on this computer only.
 
 The port is `WWW_PORT` in the application's `.env`, or 80 when it is not set. Take the IP from the system, because the one in `APP_URL` dates from the last deploy: `ip route get 1.1.1.1 | grep -oP 'src \K\S+'` on Linux, `ipconfig getifaddr en0` on macOS. If the two differ, tell the user that `APP_URL` is outdated and the application needs redeploying with docker-ansible. Mailpit works the same way on `MAILPIT_PORT`.
 
@@ -48,7 +45,7 @@ The developer usually runs it. Start it yourself when the task needs it, such as
 2. **Start:** `composer run dev` in the background. It is ready once `public/hot` exists. If `npm install` changed `package-lock.json`, do not commit that with your task.
 3. **Stop** only a server you started, once you no longer need it: `docker compose exec -T laravel pkill -f 'node_modules/.bin/vite( |$)'`. Ending the `composer run dev` process alone leaves Vite running in the container. If the user is still looking at the page, leave it running and say so.
 
-**External devices:** pages load their assets from the address in `public/hot`. With `http://0.0.0.0:<port>` or `localhost` there, the page opens on a phone without styles and scripts. Since laravel-common 14.6 its Vite plugin takes care of that. With an older one, the application's `vite.config.js` needs `server.hmr.host` set to the network IP, which the local `.env` holds in `APP_WWW`: `server: { host: '0.0.0.0', hmr: { host: env.APP_WWW || 'localhost' } }`, with `env` from `loadEnv(mode, process.cwd(), '')`. Propose that change to the user. Assets from the IP load on `http://localhost:<port>` too.
+**External devices:** pages load their assets from the address in `public/hot`. laravel-common's Vite plugin sets it to `APP_WWW` of the local `.env`, the network IP, since 14.6. If it holds `0.0.0.0` or `localhost`, a phone shows the page without styles and scripts: update laravel-common, or redeploy when `APP_WWW` is missing or outdated.
 
 ## Browser tests
 
