@@ -15,7 +15,7 @@ The stack is Blade and Livewire 4 on Bootstrap 5, compiled by Vite, with Alpine.
     - forms: `form`, `input`, `submit`
     - layout: `page-heading`, `breadcrumb`, `card`, `card-row`, `modal`, `footer`, `footer-copy`, `lang-switch`, `app-icons`
     - content: `icon`, `label`, `phone`, `message`, `tag-cloud`, `editable`, `association-history`
-    - actions: `print-button`, `copy-url`, `share-page`, `email-feedback`
+    - actions: `print-button`, `copy-url`, `share-page`, `share-button`, `share-item`, `share-order`, `native-share`, `email-feedback`
     - page state: `watch`, `page-watch`, `demo-info`, `read-only-mode-info`, `component-signatures`
   - `x-ig-user::` (laravel-user) and `x-model-browser::` (laravel-model-browser)
   - Read a component's class in the package (`src/View/Components`) for its attributes before using it.

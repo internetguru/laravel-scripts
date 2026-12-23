@@ -44,11 +44,11 @@ The port is `WWW_PORT` in the application's `.env`, or 80 when it is not set. Ta
 
 The developer usually runs it. Start it yourself when the task needs it, such as checking a style or script in the browser or running browser tests, and it is not running.
 
-1. **Check:** `docker compose exec -T laravel pgrep -f node_modules/.bin/vite`. If it prints a process, use that server. Never start a second one: it fails on the taken port and deletes the `public/hot` of the first, so pages lose their styles and scripts.
+1. **Check:** `docker compose exec -T laravel pgrep -f 'node_modules/.bin/vite( |$)'`. If it prints a process, use that server. Never start a second one: it fails on the taken port and deletes the `public/hot` of the first, so pages lose their styles and scripts.
 2. **Start:** `composer run dev` in the background. It is ready once `public/hot` exists. If `npm install` changed `package-lock.json`, do not commit that with your task.
-3. **Stop** only a server you started, once you no longer need it: `docker compose exec -T laravel pkill -f node_modules/.bin/vite`. Ending the `composer run dev` process alone leaves Vite running in the container. If the user is still looking at the page, leave it running and say so.
+3. **Stop** only a server you started, once you no longer need it: `docker compose exec -T laravel pkill -f 'node_modules/.bin/vite( |$)'`. Ending the `composer run dev` process alone leaves Vite running in the container. If the user is still looking at the page, leave it running and say so.
 
-**External devices:** pages load their assets from the address in `public/hot`. With `http://0.0.0.0:<port>` or `localhost` there, the page opens on a phone without styles and scripts. The application's `vite.config.js` then needs `server.hmr.host` set to the network IP, which the local `.env` holds in `APP_WWW`: `server: { host: '0.0.0.0', hmr: { host: env.APP_WWW || 'localhost' } }`, with `env` from `loadEnv(mode, process.cwd(), '')`. Propose that change to the user. Assets from the IP load on `http://localhost:<port>` too.
+**External devices:** pages load their assets from the address in `public/hot`. With `http://0.0.0.0:<port>` or `localhost` there, the page opens on a phone without styles and scripts. Since laravel-common 14.6 its Vite plugin takes care of that. With an older one, the application's `vite.config.js` needs `server.hmr.host` set to the network IP, which the local `.env` holds in `APP_WWW`: `server: { host: '0.0.0.0', hmr: { host: env.APP_WWW || 'localhost' } }`, with `env` from `loadEnv(mode, process.cwd(), '')`. Propose that change to the user. Assets from the IP load on `http://localhost:<port>` too.
 
 ## Browser tests
 
