@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [1.20.0] - 2026-12-27
+
+_Stable release based on [1.20.0-rc.1]._
+
 ## [1.20.0-rc.1] - 2026-12-27
 
 ## [1.19.0] - 2026-12-22
@@ -458,6 +462,7 @@ _Stable release based on [0.1.0-rc.1]._
 - New changelog file.
 
 [Unreleased]: https://github.com/internetguru/laravel-scripts/compare/staging...dev
+[1.20.0]: https://github.com/internetguru/laravel-scripts/compare/v1.19.0...v1.20.0
 [1.20.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.19.0...staging
 [1.19.0]: https://github.com/internetguru/laravel-scripts/compare/v1.18.0...v1.19.0
 [1.19.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.18.0...staging
