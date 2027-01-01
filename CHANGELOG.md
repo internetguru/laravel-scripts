@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Changed
 
 - The guidelines ask for less waiting: one review at the end of a task, only a few test files for a change of texts, one test run at a time, and a commit only after the test summary was read.
+- The guidelines tell the agent to fix problems found in its own work right away when the fix is obvious, instead of discussing them first.
 
 ## [1.20.0] - 2026-12-27
 
