@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- The guidelines ask for less waiting: one review at the end of a task, only a few test files for a change of texts, one test run at a time, and a commit only after the test summary was read.
+
 ## [1.20.0] - 2026-12-27
 
 _Stable release based on [1.20.0-rc.1]._
