@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- The guidelines ask for less waiting: one review at the end of a task, only a few test files for a change of texts, one test run at a time, and a commit only after the test summary was read.
+- The guidelines tell the agent to fix problems found in its own work right away when the fix is obvious, instead of discussing them first.
+
 ## [1.20.0] - 2026-12-27
 
 _Stable release based on [1.20.0-rc.1]._
@@ -459,6 +466,7 @@ _Stable release based on [0.1.0-rc.1]._
 
 - New changelog file.
 
+[Unreleased]: https://github.com/internetguru/laravel-scripts/compare/staging...dev
 [1.20.0]: https://github.com/internetguru/laravel-scripts/compare/v1.19.0...v1.20.0
 [1.20.0-rc.1]: https://github.com/internetguru/laravel-scripts/compare/v1.19.0...staging
 [1.19.0]: https://github.com/internetguru/laravel-scripts/compare/v1.18.0...v1.19.0
